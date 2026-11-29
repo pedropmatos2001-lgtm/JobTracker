@@ -1,7 +1,7 @@
 {
  "cursors": {
   "BEP (emprego público)": {
-   "last": 157481
+   "last": 157482
   }
  },
  "daily_sent": {
@@ -67,7 +67,7 @@
    "last_ok": "2026-11-29"
   },
   "LinkedIn": {
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_ok": "2026-11-29"
   },
   "LinkedIn (Bruxelas, assuntos europeus)": {
@@ -14783,8 +14783,8 @@
   },
   "https://pt.indeed.com/viewjob?jk=616bf7c4c6b6fb79": {
    "ev": [
-    "pedro",
-    "maria"
+    "maria",
+    "pedro"
    ],
    "first_seen": "2026-11-29",
    "k": "queijaria central|gerente de escritorio",
@@ -14981,6 +14981,15 @@
    },
    "score": 0,
    "why": "pede 8+ anos de experiência"
+  },
+  "https://pt.indeed.com/viewjob?jk=6386cb5ece9db6dd": {
+   "ev": [
+    "pedro",
+    "maria"
+   ],
+   "first_seen": "2026-11-29",
+   "k": "edp|networks operations maintenance electrician",
+   "why": "duplicada noutra fonte"
   },
   "https://pt.indeed.com/viewjob?jk=63a5184e49f9c664": {
    "ev": [
@@ -18592,6 +18601,15 @@
    "k": "auchan|operador a de loja 25h i my auchan pescadores",
    "why": "título excluído ((?<!carbon )(?<!ghg )(?<!emissions )accounting|contabil|risk analyst|marketing|atendedor|loja\\b|store\\b|chefe de turno|shift (lead|supervisor)|\\bturnos?\\b|\\bshifts?\\b|commercial excellence|content operations|hospitality|hotel)"
   },
+  "https://pt.indeed.com/viewjob?jk=966b36e8e33afb82": {
+   "ev": [
+    "maria",
+    "pedro"
+   ],
+   "first_seen": "2026-11-29",
+   "k": "monte olimpo|assistente de manutencao e operacoes",
+   "why": "título excluído (t[ée]c\\.|t[ée]cnic[oa]s? (de |superior de )?(manuten|instala|eletric|el[ée]tric|frio|avac|hvac|redes|inform[áa]tic|suporte|apoio|helpdesk|loja|vendas|comercial|obra civil|laborat)|(?<!environmental )(?<!sustainability )technician|manuten[çc][ãa]o|operador|operator)"
+  },
   "https://pt.indeed.com/viewjob?jk=968e146c9a323ba6": {
    "ev": [
     "maria",
@@ -19413,8 +19431,8 @@
   },
   "https://pt.indeed.com/viewjob?jk=a07fa845b7b4ed94": {
    "ev": [
-    "pedro",
-    "maria"
+    "maria",
+    "pedro"
    ],
    "first_seen": "2026-11-29",
    "k": "mcoutinho|rececionista de oficina loures 473 2026",
@@ -21873,6 +21891,15 @@
    "first_seen": "2026-11-24",
    "k": "pandora jewelry|seasonal shop assistant",
    "why": "duplicada noutra fonte"
+  },
+  "https://pt.indeed.com/viewjob?jk=c005816a6bfefbab": {
+   "ev": [
+    "maria",
+    "pedro"
+   ],
+   "first_seen": "2026-11-29",
+   "k": "anse|cuidador de idosos lar na maia",
+   "why": "título excluído ((?<!moderniza[çc][ãa]o )(?<!simplifica[çc][ãa]o )(?<!reforma )administrativ|back[- ]?office|\\bKYC\\b|\\bAML\\b|rece[çc]ionist|receptionist|front ?office|secret[áa]ri[oa]\\b|auxiliar|ajudante|operacional de|assistente (de )?(loja|armaz|cozinha|limpeza|geral)|fiel de armaz|armaz[ée]m|log[íi]stic|warehouse|picking|gestor[a]? de frota|fleet|centro de sa[úu]de|unidade de (sa[úu]de|cuidados)|cl[íi]nic|hospital|farm[áa]cia|enfermag|enfermeir|m[ée]dic[oa]\\b|dentist|fisioterap|cuidador|lar de idosos|golfe|golf|hotel|restaura|cozinh|limpeza|seguran[çc]a privada|vigilante|call ?cent|contact ?cent|customer care|talent acquisition|recruit|recrutador|recrutamento|headhunt|facility manager|manager facility|facilities (manager|coordinator|technician)|telco|telecom|\\bS/?4\\b|\\bHANA\\b|cegid|\\bPHC\\b|primavera|consultor funcional|functional consultant|engineering manager|oper[áa]ri|servente|indiferenciad|cantoneir|eletricista|canalizador|serralheir|soldador|jardineir|condutor|pedreir|calceteir|carpinteir|\\bBig ?(4|Four)\\b)"
   },
   "https://pt.indeed.com/viewjob?jk=c07c0b7067e86ea5": {
    "ev": [
@@ -26025,6 +26052,15 @@
    "first_seen": "2026-11-15",
    "k": "troia|empregado a de balcao troia golf",
    "why": "título excluído ((?<!moderniza[çc][ãa]o )(?<!simplifica[çc][ãa]o )(?<!reforma )administrativ|back[- ]?office|\\bKYC\\b|\\bAML\\b|rece[çc]ionist|receptionist|front ?office|secret[áa]ri[oa]\\b|auxiliar|ajudante|operacional de|assistente (de )?(loja|armaz|cozinha|limpeza|geral)|fiel de armaz|armaz[ée]m|log[íi]stic|warehouse|picking|gestor[a]? de frota|fleet|centro de sa[úu]de|unidade de (sa[úu]de|cuidados)|cl[íi]nic|hospital|farm[áa]cia|enfermag|enfermeir|m[ée]dic[oa]\\b|dentist|fisioterap|cuidador|lar de idosos|golfe|golf|hotel|restaura|cozinh|limpeza|seguran[çc]a privada|vigilante|call ?cent|contact ?cent|customer care|talent acquisition|recruit|recrutador|recrutamento|headhunt|facility manager|manager facility|facilities (manager|coordinator|technician)|telco|telecom|\\bS/?4\\b|\\bHANA\\b|cegid|\\bPHC\\b|primavera|consultor funcional|functional consultant|engineering manager|oper[áa]ri|servente|indiferenciad|cantoneir|eletricista|canalizador|serralheir|soldador|jardineir|condutor|pedreir|calceteir|carpinteir|\\bBig ?(4|Four)\\b)"
+  },
+  "https://pt.indeed.com/viewjob?jk=f49b949faa1ad12d": {
+   "ev": [
+    "pedro",
+    "maria"
+   ],
+   "first_seen": "2026-11-29",
+   "k": "queijaria central|gerente de escritorio",
+   "why": "duplicada noutra fonte"
   },
   "https://pt.indeed.com/viewjob?jk=f4a03d67f5fcb3b2": {
    "ev": [
@@ -30637,6 +30673,15 @@
    "k": "junta de freguesia de guia|assistente operacional area de servicos gerais as funcoes a exercer sao as enquadradas no conteudo funcional da",
    "why": "carreira fora do alvo (Assistente Operacional)"
   },
+  "https://www.bep.gov.pt/pages/oferta/Oferta_Detalhes.aspx?CodOferta=157482": {
+   "ev": [
+    "maria",
+    "pedro"
+   ],
+   "first_seen": "2026-11-29",
+   "k": "instituto da mobilidade e dos transportes i p|assistente tecnico caraterizacao do posto de trabalho de acordo com o respetivo perfil de competencias",
+   "why": "oferta pendente"
+  },
   "https://www.emsa.europa.eu/jobs/vacancies/item/5820-emsa-sne-2026-03.html": {
    "ev": [
     "maria",
@@ -33520,8 +33565,8 @@
   },
   "https://www.linkedin.com/jobs/view/4443377649": {
    "ev": [
-    "pedro",
-    "maria"
+    "maria",
+    "pedro"
    ],
    "first_seen": "2026-11-29",
    "k": "hikma pharmaceuticals|project manager",
@@ -34076,6 +34121,15 @@
    },
    "score": 4,
    "why": "só um tema, e não no título: a vaga não é sobre isso"
+  },
+  "https://www.linkedin.com/jobs/view/4450801548": {
+   "ev": [
+    "maria",
+    "pedro"
+   ],
+   "first_seen": "2026-11-29",
+   "k": "elanco|senior associate regulatory cmc biocides pesticides topicals collars",
+   "why": "local fora do alvo (Kiel, Schleswig-Holstein, Alemanha)"
   },
   "https://www.linkedin.com/jobs/view/4451007746": {
    "ev": [
@@ -92015,6 +92069,15 @@
    "k": "danish refugee council dansk flygtningehjlp|global investigations lead in copenhagen london tunis or dakar",
    "why": "local fora do alvo (Copenhague, Região da Capital, Dinamarca)"
   },
+  "https://www.linkedin.com/jobs/view/4495301685": {
+   "ev": [
+    "maria",
+    "pedro"
+   ],
+   "first_seen": "2026-11-29",
+   "k": "ministerium fur wirtschaft energie klimaschutz und europa|referentin referent energieinfrastrukturen",
+   "why": "local fora do alvo (Potsdam, Brandenburgo, Alemanha)"
+  },
   "https://www.linkedin.com/jobs/view/4495303960": {
    "ev": [
     "maria",
@@ -92115,6 +92178,15 @@
    },
    "score": 10,
    "why": ""
+  },
+  "https://www.linkedin.com/jobs/view/4495309332": {
+   "ev": [
+    "maria",
+    "pedro"
+   ],
+   "first_seen": "2026-11-29",
+   "k": "der landrat als kreispolizeibehorde hochsauerlandkreis|sachbearbeitung fur behordenstrategie controlling",
+   "why": "local fora do alvo (Meschede, Renânia do Norte-Vestfália, Alemanha)"
   },
   "https://www.linkedin.com/jobs/view/4495309716": {
    "ev": [
@@ -92703,6 +92775,33 @@
    "score": 0,
    "why": "sem nenhum dos temas do perfil (pontuação 0)"
   },
+  "https://www.linkedin.com/jobs/view/4495364821": {
+   "ev": [
+    "maria",
+    "pedro"
+   ],
+   "first_seen": "2026-11-29",
+   "k": "institut national d enseignement superi|gestionnaire de contrats de recherche h f",
+   "why": "local fora do alvo (Montpellier, Occitânia, França)"
+  },
+  "https://www.linkedin.com/jobs/view/4495371805": {
+   "ev": [
+    "maria",
+    "pedro"
+   ],
+   "first_seen": "2026-11-29",
+   "k": "stadt halle fachbereich personal|teamleiter fordermittel",
+   "why": "local fora do alvo (Halle (Saale), Saxônia-Anhalt, Alemanha)"
+  },
+  "https://www.linkedin.com/jobs/view/4495386161": {
+   "ev": [
+    "maria",
+    "pedro"
+   ],
+   "first_seen": "2026-11-29",
+   "k": "abdi yarcu|rechtsanwaltin rechtsanwalt mit schwerpunkt migrationsrecht",
+   "why": "local fora do alvo (Hanóver, Baixa Saxónia, Alemanha)"
+  },
   "https://www.linkedin.com/jobs/view/4495389452": {
    "ev": [
     "maria",
@@ -92723,8 +92822,8 @@
   },
   "https://www.linkedin.com/jobs/view/4495396940": {
    "ev": [
-    "pedro",
-    "maria"
+    "maria",
+    "pedro"
    ],
    "first_seen": "2026-11-29",
    "k": "ignite|spanish speaking content moderator",
@@ -94050,8 +94149,8 @@
   },
   "https://www.linkedin.com/jobs/view/4495614499": {
    "ev": [
-    "pedro",
-    "maria"
+    "maria",
+    "pedro"
    ],
    "first_seen": "2026-11-29",
    "k": "revolut|operations manager",
@@ -94068,8 +94167,8 @@
   },
   "https://www.linkedin.com/jobs/view/4495620368": {
    "ev": [
-    "pedro",
-    "maria"
+    "maria",
+    "pedro"
    ],
    "first_seen": "2026-11-29",
    "k": "quantivos|spanish content moderator lisbon",
@@ -95508,8 +95607,8 @@
   },
   "https://www.linkedin.com/jobs/view/4496003802": {
    "ev": [
-    "pedro",
-    "maria"
+    "maria",
+    "pedro"
    ],
    "first_seen": "2026-11-29",
    "k": "bosch home comfort|junior ux ui designer",
@@ -95829,8 +95928,8 @@
   },
   "https://www.linkedin.com/jobs/view/4496078397": {
    "ev": [
-    "pedro",
-    "maria"
+    "maria",
+    "pedro"
    ],
    "first_seen": "2026-11-29",
    "k": "agris|payroll manager agris cadaval",
