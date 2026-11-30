@@ -1,7 +1,7 @@
 {
  "cursors": {
   "BEP (emprego público)": {
-   "last": 157482
+   "last": 157484
   }
  },
  "daily_sent": {
@@ -16,19 +16,19 @@
   },
   "BEP (emprego público)": {
    "fail_streak": 0,
-   "last_ok": "2026-11-29"
+   "last_ok": "2026-11-30"
   },
   "EDP (Lisboa)": {
    "fail_streak": 0,
-   "last_ok": "2026-11-29"
+   "last_ok": "2026-11-30"
   },
   "EDP (Porto)": {
    "fail_streak": 0,
-   "last_ok": "2026-11-29"
+   "last_ok": "2026-11-30"
   },
   "EMSA (agência europeia, Lisboa)": {
    "fail_streak": 0,
-   "last_ok": "2026-11-29"
+   "last_ok": "2026-11-30"
   },
   "EU Careers (agências, Lisboa)": {
    "fail_streak": 1,
@@ -40,7 +40,7 @@
   },
   "EuroBrussels (remoto)": {
    "fail_streak": 0,
-   "last_ok": "2026-11-29"
+   "last_ok": "2026-11-30"
   },
   "Galp (Lisboa)": {
    "fail_streak": 1,
@@ -52,11 +52,11 @@
   },
   "Greenvolt": {
    "fail_streak": 0,
-   "last_ok": "2026-11-29"
+   "last_ok": "2026-11-30"
   },
   "Indeed": {
    "fail_streak": 0,
-   "last_ok": "2026-11-29"
+   "last_ok": "2026-11-30"
   },
   "LIPOR": {
    "fail_streak": 1,
@@ -64,10 +64,10 @@
   },
   "Lightsource bp (Lisboa)": {
    "fail_streak": 0,
-   "last_ok": "2026-11-29"
+   "last_ok": "2026-11-30"
   },
   "LinkedIn": {
-   "fail_streak": 1,
+   "fail_streak": 2,
    "last_ok": "2026-11-29"
   },
   "LinkedIn (Bruxelas, assuntos europeus)": {
@@ -76,31 +76,31 @@
   },
   "LinkedIn (Bruxelas, só remoto)": {
    "fail_streak": 0,
-   "last_ok": "2026-11-29"
+   "last_ok": "2026-11-30"
   },
   "LinkedIn (ambiente e sustentabilidade)": {
    "fail_streak": 0,
-   "last_ok": "2026-11-29"
+   "last_ok": "2026-11-30"
   },
   "LinkedIn (empresas-alvo)": {
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_ok": "2026-11-29"
   },
   "LinkedIn (política e assuntos europeus)": {
    "fail_streak": 0,
-   "last_ok": "2026-11-29"
+   "last_ok": "2026-11-30"
   },
   "LinkedIn (remoto UE)": {
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_ok": "2026-11-29"
   },
   "Plataforma ONGD": {
    "fail_streak": 0,
-   "last_ok": "2026-11-29"
+   "last_ok": "2026-11-30"
   },
   "Porto Ambiente": {
    "fail_streak": 0,
-   "last_ok": "2026-11-29"
+   "last_ok": "2026-11-30"
   },
   "ReliefWeb (remoto)": {
    "fail_streak": 1,
@@ -108,19 +108,19 @@
   },
   "Remotive": {
    "fail_streak": 0,
-   "last_ok": "2026-11-29"
+   "last_ok": "2026-11-30"
   },
   "Systemiq": {
    "fail_streak": 0,
-   "last_ok": "2026-11-29"
+   "last_ok": "2026-11-30"
   },
   "UNU (Guimarães)": {
    "fail_streak": 0,
-   "last_ok": "2026-11-29"
+   "last_ok": "2026-11-30"
   },
   "UNjobs (Portugal)": {
    "fail_streak": 0,
-   "last_ok": "2026-11-29"
+   "last_ok": "2026-11-30"
   }
  },
  "logos": {
@@ -565,6 +565,38 @@
   "ypo": "https://media.licdn.com/dms/image/v2/C4D0BAQHJuDBnid45Ow/company-logo_100_100/company-logo_100_100/0/1630573619086/ypoglobal_logo?e=2147483647&v=beta&t=gWwwvlzwuLRd8G_KXI3-FQZax9tDM752niW4eCtAO5o"
  },
  "matches": [
+  {
+   "company": "EDP",
+   "domain": "edp.com",
+   "first_seen": "2026-11-30",
+   "flags": [
+    "sem salário indicado"
+   ],
+   "location": "Lisboa, P11, Portugal",
+   "logo": "https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/f6561614ebb53e4d7acc274ce676c1d0",
+   "partial": false,
+   "posted": "2026-11-30",
+   "profiles": {
+    "pedro": {
+     "flags": [
+      "sem salário indicado"
+     ],
+     "score": 12,
+     "themes": [
+      "Smart cities e mobilidade",
+      "Utilities: energia, água e resíduos"
+     ]
+    }
+   },
+   "remote": null,
+   "salary_max": null,
+   "salary_min": null,
+   "score": 12,
+   "source": "indeed",
+   "title": "Networks Planning & Projects Electrician (Lisboa)",
+   "unverified": false,
+   "url": "https://pt.indeed.com/viewjob?jk=0143535748e3127c"
+  },
   {
    "company": "Siemens Energy",
    "domain": "",
@@ -5740,43 +5772,6 @@
    "title": "Sustainability Analyst",
    "unverified": false,
    "url": "https://www.linkedin.com/jobs/view/4493632743"
-  },
-  {
-   "company": "ENGIE Hidroelétricas do Douro",
-   "domain": "",
-   "first_seen": "2026-11-23",
-   "flags": [
-    "menciona holandês/alemão/francês: confirmar se é obrigatório",
-    "pede 5+ anos: esticado para o teu perfil",
-    "sem salário indicado"
-   ],
-   "location": "Porto, Porto, Portugal",
-   "logo": "https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/6c27efde32ba1b848dfae07468c80f90",
-   "partial": false,
-   "posted": "2026-11-23",
-   "profiles": {
-    "pedro": {
-     "flags": [
-      "menciona holandês/alemão/francês: confirmar se é obrigatório",
-      "pede 5+ anos: esticado para o teu perfil",
-      "sem salário indicado"
-     ],
-     "score": 18,
-     "themes": [
-      "Processos e melhoria contínua",
-      "Utilities: energia, água e resíduos",
-      "PMO e programas"
-     ]
-    }
-   },
-   "remote": null,
-   "salary_max": null,
-   "salary_min": null,
-   "score": 18,
-   "source": "linkedin",
-   "title": "Planning & Project Manager",
-   "unverified": false,
-   "url": "https://www.linkedin.com/jobs/view/4493642456"
   }
  ],
  "rules_hash": "bdcba1604f31",
@@ -6613,6 +6608,15 @@
    "k": "edp|networks operations maintenance electrician",
    "why": "duplicada noutra fonte"
   },
+  "https://jobs.edp.com/job/Lisboa-Networks-Planning-&-Projects-Electrician-%28Lisboa%29/1461096233": {
+   "ev": [
+    "pedro",
+    "maria"
+   ],
+   "first_seen": "2026-11-30",
+   "k": "edp|networks planning projects electrician",
+   "why": "duplicada noutra fonte"
+  },
   "https://jobs.edp.com/job/Lisboa-Strategic-Business-Analyst/1460826033": {
    "ev": [
     "maria",
@@ -6910,6 +6914,20 @@
    },
    "score": 3,
    "why": "só um tema, e não no título: a vaga não é sobre isso"
+  },
+  "https://pt.indeed.com/viewjob?jk=0143535748e3127c": {
+   "ev": [
+    "maria",
+    "pedro"
+   ],
+   "first_seen": "2026-11-30",
+   "k": "edp|networks planning projects electrician",
+   "per": {
+    "maria": "só um tema, e não no título: a vaga não é sobre isso",
+    "pedro": 12
+   },
+   "score": 12,
+   "why": ""
   },
   "https://pt.indeed.com/viewjob?jk=015fe05e0e06d0d8": {
    "ev": [
@@ -10150,6 +10168,15 @@
    "k": "solidnetworks|linha de apoio ao cliente banca 11 20h",
    "why": "título excluído (account manager|key account|\\bKAM\\b|business development|comercial|commercial (manager|director|lead|analyst|specialist|officer|executive|coordinator)|customer (service|support|success)|apoio ao cliente|speaker)"
   },
+  "https://pt.indeed.com/viewjob?jk=27e454f7d552d118": {
+   "ev": [
+    "pedro",
+    "maria"
+   ],
+   "first_seen": "2026-11-30",
+   "k": "edp|networks operations maintenance electrician",
+   "why": "duplicada noutra fonte"
+  },
   "https://pt.indeed.com/viewjob?jk=28031e80ebe0d51e": {
    "ev": [
     "maria",
@@ -10513,6 +10540,15 @@
    "first_seen": "2026-11-18",
    "k": "mota engil|assistente administrativo figueira da foz",
    "why": "duplicada noutra fonte"
+  },
+  "https://pt.indeed.com/viewjob?jk=2c83db6cf77a30a1": {
+   "ev": [
+    "maria",
+    "pedro"
+   ],
+   "first_seen": "2026-11-30",
+   "k": "sorriso vaidoso|procuro assistente para clinica dentaria",
+   "why": "título excluído ((?<!moderniza[çc][ãa]o )(?<!simplifica[çc][ãa]o )(?<!reforma )administrativ|back[- ]?office|\\bKYC\\b|\\bAML\\b|rece[çc]ionist|receptionist|front ?office|secret[áa]ri[oa]\\b|auxiliar|ajudante|operacional de|assistente (de )?(loja|armaz|cozinha|limpeza|geral)|fiel de armaz|armaz[ée]m|log[íi]stic|warehouse|picking|gestor[a]? de frota|fleet|centro de sa[úu]de|unidade de (sa[úu]de|cuidados)|cl[íi]nic|hospital|farm[áa]cia|enfermag|enfermeir|m[ée]dic[oa]\\b|dentist|fisioterap|cuidador|lar de idosos|golfe|golf|hotel|restaura|cozinh|limpeza|seguran[çc]a privada|vigilante|call ?cent|contact ?cent|customer care|talent acquisition|recruit|recrutador|recrutamento|headhunt|facility manager|manager facility|facilities (manager|coordinator|technician)|telco|telecom|\\bS/?4\\b|\\bHANA\\b|cegid|\\bPHC\\b|primavera|consultor funcional|functional consultant|engineering manager|oper[áa]ri|servente|indiferenciad|cantoneir|eletricista|canalizador|serralheir|soldador|jardineir|condutor|pedreir|calceteir|carpinteir|\\bBig ?(4|Four)\\b)"
   },
   "https://pt.indeed.com/viewjob?jk=2c9f8528d28e2a10": {
    "ev": [
@@ -12292,6 +12328,15 @@
    },
    "score": 0,
    "why": "empresa excluída deste perfil"
+  },
+  "https://pt.indeed.com/viewjob?jk=41753d24e498cfd5": {
+   "ev": [
+    "maria",
+    "pedro"
+   ],
+   "first_seen": "2026-11-30",
+   "k": "deel|business development partner success lisbon",
+   "why": "título excluído (account manager|key account|\\bKAM\\b|business development|comercial|commercial (manager|director|lead|analyst|specialist|officer|executive|coordinator)|customer (service|support|success)|apoio ao cliente|speaker)"
   },
   "https://pt.indeed.com/viewjob?jk=418c0a4237859962": {
    "ev": [
@@ -14984,8 +15029,8 @@
   },
   "https://pt.indeed.com/viewjob?jk=6386cb5ece9db6dd": {
    "ev": [
-    "pedro",
-    "maria"
+    "maria",
+    "pedro"
    ],
    "first_seen": "2026-11-29",
    "k": "edp|networks operations maintenance electrician",
@@ -25138,6 +25183,15 @@
    "k": "lidl|operador a de loja tabua 1 000 1 250",
    "why": "título excluído ((?<!carbon )(?<!ghg )(?<!emissions )accounting|contabil|risk analyst|marketing|atendedor|loja\\b|store\\b|chefe de turno|shift (lead|supervisor)|\\bturnos?\\b|\\bshifts?\\b|commercial excellence|content operations|hospitality|hotel)"
   },
+  "https://pt.indeed.com/viewjob?jk=e8368dd800623327": {
+   "ev": [
+    "maria",
+    "pedro"
+   ],
+   "first_seen": "2026-11-30",
+   "k": "transnelcar|administrativo recursos humanos",
+   "why": "título excluído ((?<!moderniza[çc][ãa]o )(?<!simplifica[çc][ãa]o )(?<!reforma )administrativ|back[- ]?office|\\bKYC\\b|\\bAML\\b|rece[çc]ionist|receptionist|front ?office|secret[áa]ri[oa]\\b|auxiliar|ajudante|operacional de|assistente (de )?(loja|armaz|cozinha|limpeza|geral)|fiel de armaz|armaz[ée]m|log[íi]stic|warehouse|picking|gestor[a]? de frota|fleet|centro de sa[úu]de|unidade de (sa[úu]de|cuidados)|cl[íi]nic|hospital|farm[áa]cia|enfermag|enfermeir|m[ée]dic[oa]\\b|dentist|fisioterap|cuidador|lar de idosos|golfe|golf|hotel|restaura|cozinh|limpeza|seguran[çc]a privada|vigilante|call ?cent|contact ?cent|customer care|talent acquisition|recruit|recrutador|recrutamento|headhunt|facility manager|manager facility|facilities (manager|coordinator|technician)|telco|telecom|\\bS/?4\\b|\\bHANA\\b|cegid|\\bPHC\\b|primavera|consultor funcional|functional consultant|engineering manager|oper[áa]ri|servente|indiferenciad|cantoneir|eletricista|canalizador|serralheir|soldador|jardineir|condutor|pedreir|calceteir|carpinteir|\\bBig ?(4|Four)\\b)"
+  },
   "https://pt.indeed.com/viewjob?jk=e836f2c64817fb9b": {
    "ev": [
     "maria",
@@ -25966,6 +26020,15 @@
    "score": 0,
    "why": "pede 10+ anos de experiência"
   },
+  "https://pt.indeed.com/viewjob?jk=f38ad3d3e49a7799": {
+   "ev": [
+    "maria",
+    "pedro"
+   ],
+   "first_seen": "2026-11-30",
+   "k": "workjob|precisa se cuidadora idoso alcobaca",
+   "why": "título excluído ((?<!moderniza[çc][ãa]o )(?<!simplifica[çc][ãa]o )(?<!reforma )administrativ|back[- ]?office|\\bKYC\\b|\\bAML\\b|rece[çc]ionist|receptionist|front ?office|secret[áa]ri[oa]\\b|auxiliar|ajudante|operacional de|assistente (de )?(loja|armaz|cozinha|limpeza|geral)|fiel de armaz|armaz[ée]m|log[íi]stic|warehouse|picking|gestor[a]? de frota|fleet|centro de sa[úu]de|unidade de (sa[úu]de|cuidados)|cl[íi]nic|hospital|farm[áa]cia|enfermag|enfermeir|m[ée]dic[oa]\\b|dentist|fisioterap|cuidador|lar de idosos|golfe|golf|hotel|restaura|cozinh|limpeza|seguran[çc]a privada|vigilante|call ?cent|contact ?cent|customer care|talent acquisition|recruit|recrutador|recrutamento|headhunt|facility manager|manager facility|facilities (manager|coordinator|technician)|telco|telecom|\\bS/?4\\b|\\bHANA\\b|cegid|\\bPHC\\b|primavera|consultor funcional|functional consultant|engineering manager|oper[áa]ri|servente|indiferenciad|cantoneir|eletricista|canalizador|serralheir|soldador|jardineir|condutor|pedreir|calceteir|carpinteir|\\bBig ?(4|Four)\\b)"
+  },
   "https://pt.indeed.com/viewjob?jk=f38b97a7f6a16874": {
    "ev": [
     "maria",
@@ -26055,8 +26118,8 @@
   },
   "https://pt.indeed.com/viewjob?jk=f49b949faa1ad12d": {
    "ev": [
-    "pedro",
-    "maria"
+    "maria",
+    "pedro"
    ],
    "first_seen": "2026-11-29",
    "k": "queijaria central|gerente de escritorio",
@@ -30681,6 +30744,20 @@
    "first_seen": "2026-11-29",
    "k": "instituto da mobilidade e dos transportes i p|assistente tecnico caraterizacao do posto de trabalho de acordo com o respetivo perfil de competencias",
    "why": "oferta pendente"
+  },
+  "https://www.bep.gov.pt/pages/oferta/Oferta_Detalhes.aspx?CodOferta=157484": {
+   "ev": [
+    "maria",
+    "pedro"
+   ],
+   "first_seen": "2026-11-30",
+   "k": "instituto da mobilidade e dos transportes i p|tecnico superior caracterizacao do posto de trabalho de acordo com os respetivos perfis de competencias co",
+   "per": {
+    "maria": "sem nenhum dos temas do perfil (pontuação 1)",
+    "pedro": "só um tema, e não no título: a vaga não é sobre isso"
+   },
+   "score": 3,
+   "why": "só um tema, e não no título: a vaga não é sobre isso"
   },
   "https://www.emsa.europa.eu/jobs/vacancies/item/5820-emsa-sne-2026-03.html": {
    "ev": [
