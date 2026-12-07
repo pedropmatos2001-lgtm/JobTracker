@@ -5,7 +5,7 @@
   }
  },
  "daily_sent": {
-  "hb:pedro": "2026-11-23",
+  "hb:pedro": "2026-12-07",
   "radar:maria": "2026-12-04",
   "radar:pedro": "2026-12-04"
  },
@@ -16,19 +16,19 @@
   },
   "BEP (emprego público)": {
    "fail_streak": 0,
-   "last_ok": "2026-12-06"
+   "last_ok": "2026-12-07"
   },
   "EDP (Lisboa)": {
    "fail_streak": 0,
-   "last_ok": "2026-12-06"
+   "last_ok": "2026-12-07"
   },
   "EDP (Porto)": {
    "fail_streak": 0,
-   "last_ok": "2026-12-06"
+   "last_ok": "2026-12-07"
   },
   "EMSA (agência europeia, Lisboa)": {
    "fail_streak": 0,
-   "last_ok": "2026-12-06"
+   "last_ok": "2026-12-07"
   },
   "EU Careers (agências, Lisboa)": {
    "fail_streak": 1,
@@ -39,7 +39,7 @@
    "last_ok": ""
   },
   "EuroBrussels (remoto)": {
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_ok": "2026-12-06"
   },
   "Galp (Lisboa)": {
@@ -52,11 +52,11 @@
   },
   "Greenvolt": {
    "fail_streak": 0,
-   "last_ok": "2026-12-06"
+   "last_ok": "2026-12-07"
   },
   "Indeed": {
    "fail_streak": 0,
-   "last_ok": "2026-12-06"
+   "last_ok": "2026-12-07"
   },
   "LIPOR": {
    "fail_streak": 1,
@@ -64,10 +64,10 @@
   },
   "Lightsource bp (Lisboa)": {
    "fail_streak": 0,
-   "last_ok": "2026-12-06"
+   "last_ok": "2026-12-07"
   },
   "LinkedIn": {
-   "fail_streak": 1,
+   "fail_streak": 2,
    "last_ok": "2026-12-06"
   },
   "LinkedIn (Bruxelas, assuntos europeus)": {
@@ -75,32 +75,32 @@
    "last_ok": "2026-11-17"
   },
   "LinkedIn (Bruxelas, só remoto)": {
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_ok": "2026-12-06"
   },
   "LinkedIn (ambiente e sustentabilidade)": {
    "fail_streak": 0,
-   "last_ok": "2026-12-06"
+   "last_ok": "2026-12-07"
   },
   "LinkedIn (empresas-alvo)": {
    "fail_streak": 0,
-   "last_ok": "2026-12-06"
+   "last_ok": "2026-12-07"
   },
   "LinkedIn (política e assuntos europeus)": {
    "fail_streak": 0,
-   "last_ok": "2026-12-06"
+   "last_ok": "2026-12-07"
   },
   "LinkedIn (remoto UE)": {
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_ok": "2026-12-06"
   },
   "Plataforma ONGD": {
    "fail_streak": 0,
-   "last_ok": "2026-12-06"
+   "last_ok": "2026-12-07"
   },
   "Porto Ambiente": {
    "fail_streak": 0,
-   "last_ok": "2026-12-06"
+   "last_ok": "2026-12-07"
   },
   "ReliefWeb (remoto)": {
    "fail_streak": 1,
@@ -108,19 +108,19 @@
   },
   "Remotive": {
    "fail_streak": 0,
-   "last_ok": "2026-12-06"
+   "last_ok": "2026-12-07"
   },
   "Systemiq": {
    "fail_streak": 0,
-   "last_ok": "2026-12-06"
+   "last_ok": "2026-12-07"
   },
   "UNU (Guimarães)": {
    "fail_streak": 0,
-   "last_ok": "2026-12-06"
+   "last_ok": "2026-12-07"
   },
   "UNjobs (Portugal)": {
    "fail_streak": 0,
-   "last_ok": "2026-12-06"
+   "last_ok": "2026-12-07"
   }
  },
  "logos": {
@@ -6958,6 +6958,20 @@
    "k": "actionaid mocambique|assistente de projetos",
    "why": "local fora do alvo (Maputo, Moçambique)"
   },
+  "https://pt.indeed.com/viewjob?jk=002c629ffd3e76b4": {
+   "ev": [
+    "maria",
+    "pedro"
+   ],
+   "first_seen": "2026-12-07",
+   "k": "place fit centers|professor de sala de exercicio personal trainer e aulas de espinho",
+   "per": {
+    "maria": "título excluído (motorista|driver|operador|operator|t[ée]c\\.|technician|manuten[çc][ãa]o|enfermeir|m[ée]dic[oa]\\b|professor|docente)",
+    "pedro": "salário máximo 28000 abaixo de 30000"
+   },
+   "score": 0,
+   "why": "salário máximo 28000 abaixo de 30000"
+  },
   "https://pt.indeed.com/viewjob?jk=003647893521c456": {
    "ev": [
     "maria",
@@ -9844,8 +9858,8 @@
   },
   "https://pt.indeed.com/viewjob?jk=1ae28dccb5a42507": {
    "ev": [
-    "pedro",
-    "maria"
+    "maria",
+    "pedro"
    ],
    "first_seen": "2026-12-06",
    "k": "solucao futuro|operadores de call center vendas",
@@ -18625,6 +18639,20 @@
    "first_seen": "2026-11-28",
    "k": "trofa saude|rececionista trofa saude substituicao licenca parental",
    "why": "título excluído ((?<!moderniza[çc][ãa]o )(?<!simplifica[çc][ãa]o )(?<!reforma )administrativ|back[- ]?office|\\bKYC\\b|\\bAML\\b|rece[çc]ionist|receptionist|front ?office|secret[áa]ri[oa]\\b|auxiliar|ajudante|operacional de|assistente (de )?(loja|armaz|cozinha|limpeza|geral)|fiel de armaz|armaz[ée]m|log[íi]stic|warehouse|picking|gestor[a]? de frota|fleet|centro de sa[úu]de|unidade de (sa[úu]de|cuidados)|cl[íi]nic|hospital|farm[áa]cia|enfermag|enfermeir|m[ée]dic[oa]\\b|dentist|fisioterap|cuidador|lar de idosos|golfe|golf|hotel|restaura|cozinh|limpeza|seguran[çc]a privada|vigilante|call ?cent|contact ?cent|customer care|talent acquisition|recruit|recrutador|recrutamento|headhunt|facility manager|manager facility|facilities (manager|coordinator|technician)|telco|telecom|\\bS/?4\\b|\\bHANA\\b|cegid|\\bPHC\\b|primavera|consultor funcional|functional consultant|engineering manager|oper[áa]ri|servente|indiferenciad|cantoneir|eletricista|canalizador|serralheir|soldador|jardineir|condutor|pedreir|calceteir|carpinteir|\\bBig ?(4|Four)\\b)"
+  },
+  "https://pt.indeed.com/viewjob?jk=70a15ff020576dd3": {
+   "ev": [
+    "maria",
+    "pedro"
+   ],
+   "first_seen": "2026-12-07",
+   "k": "avis budget|mecanico a",
+   "per": {
+    "maria": "sem nenhum dos temas do perfil (pontuação 0)",
+    "pedro": "pede só 1 ano(s): provável nível júnior"
+   },
+   "score": 0,
+   "why": "pede só 1 ano(s): provável nível júnior"
   },
   "https://pt.indeed.com/viewjob?jk=70a415f94a72da91": {
    "ev": [
@@ -39704,6 +39732,15 @@
    "score": 0,
    "why": "sem nenhum dos temas do perfil (pontuação 0)"
   },
+  "https://www.linkedin.com/jobs/view/4399039273": {
+   "ev": [
+    "maria",
+    "pedro"
+   ],
+   "first_seen": "2026-11-17",
+   "k": "ey|senior accounting compliance reporting lisboa",
+   "why": "empresa excluída deste perfil"
+  },
   "https://www.linkedin.com/jobs/view/4399068267": {
    "ev": [
     "maria",
@@ -41651,6 +41688,15 @@
    },
    "score": 5,
    "why": ""
+  },
+  "https://www.linkedin.com/jobs/view/4441551894": {
+   "ev": [
+    "pedro",
+    "maria"
+   ],
+   "first_seen": "2026-12-07",
+   "k": "ey|ot security senior consultant",
+   "why": "duplicada noutra fonte"
   },
   "https://www.linkedin.com/jobs/view/4441570022": {
    "ev": [
@@ -49481,6 +49527,15 @@
    ],
    "first_seen": "2026-11-16",
    "k": "ey|manager ai data engineer lisboa porto",
+   "why": "empresa excluída deste perfil"
+  },
+  "https://www.linkedin.com/jobs/view/4479410034": {
+   "ev": [
+    "maria",
+    "pedro"
+   ],
+   "first_seen": "2026-11-17",
+   "k": "ey|consultant senior consultant data engineer lisboa porto",
    "why": "empresa excluída deste perfil"
   },
   "https://www.linkedin.com/jobs/view/4479412212": {
@@ -104968,8 +105023,8 @@
   },
   "https://www.linkedin.com/jobs/view/4495195045": {
    "ev": [
-    "pedro",
-    "maria"
+    "maria",
+    "pedro"
    ],
    "first_seen": "2026-12-06",
    "k": "elanco|senior associate regulatory cmc biocides pesticides topicals collars",
@@ -113108,6 +113163,15 @@
    "k": "placement international|global director of sales account management",
    "why": "título excluído (sales|vendas|account executive|recruiter|driver|motorista|assistente)"
   },
+  "https://www.linkedin.com/jobs/view/4496135017": {
+   "ev": [
+    "pedro",
+    "maria"
+   ],
+   "first_seen": "2026-12-07",
+   "k": "ey|europe west technology compliance governance coordinator",
+   "why": "duplicada noutra fonte"
+  },
   "https://www.linkedin.com/jobs/view/4496135379": {
    "ev": [
     "maria",
@@ -113308,8 +113372,8 @@
   },
   "https://www.linkedin.com/jobs/view/4496179485": {
    "ev": [
-    "pedro",
-    "maria"
+    "maria",
+    "pedro"
    ],
    "first_seen": "2026-12-06",
    "k": "keyrock|quant trader intern",
@@ -113340,8 +113404,8 @@
   },
   "https://www.linkedin.com/jobs/view/4496187232": {
    "ev": [
-    "pedro",
-    "maria"
+    "maria",
+    "pedro"
    ],
    "first_seen": "2026-12-06",
    "k": "keyrock|quant trader intern",
@@ -131953,13 +132017,6 @@
    ],
    "first_seen": "2026-11-17"
   },
-  "https://www.linkedin.com/jobs/view/4399039273": {
-   "ev": [
-    "maria",
-    "pedro"
-   ],
-   "first_seen": "2026-11-17"
-  },
   "https://www.linkedin.com/jobs/view/4401762394": {
    "ev": [
     "maria",
@@ -133052,13 +133109,6 @@
     "pedro"
    ],
    "first_seen": "2026-11-15"
-  },
-  "https://www.linkedin.com/jobs/view/4479410034": {
-   "ev": [
-    "maria",
-    "pedro"
-   ],
-   "first_seen": "2026-11-17"
   },
   "https://www.linkedin.com/jobs/view/4479427541": {
    "ev": [
