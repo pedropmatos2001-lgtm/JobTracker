@@ -1026,6 +1026,75 @@
    "url": "https://www.linkedin.com/jobs/view/4503310171"
   },
   {
+   "company": "Adecco Permanent Recruitment",
+   "domain": "",
+   "first_seen": "2026-12-19",
+   "flags": [
+    "não indica anos de experiência",
+    "sem salário indicado"
+   ],
+   "location": "Lisboa e Região",
+   "logo": "https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/01b0c77e1f0e88fb374fd762b513d084",
+   "partial": false,
+   "posted": "2026-12-19",
+   "profiles": {
+    "pedro": {
+     "flags": [
+      "não indica anos de experiência",
+      "sem salário indicado"
+     ],
+     "score": 9,
+     "themes": [
+      "Processos e melhoria contínua",
+      "Gestão de operações"
+     ]
+    }
+   },
+   "remote": null,
+   "salary_max": null,
+   "salary_min": null,
+   "score": 9,
+   "source": "linkedin",
+   "title": "Area Manager",
+   "unverified": false,
+   "url": "https://www.linkedin.com/jobs/view/4502804306"
+  },
+  {
+   "company": "Jobgether",
+   "domain": "",
+   "first_seen": "2026-12-19",
+   "flags": [
+    "1 sinal(is) negativo(s) (vendas/comissões/etc.)",
+    "sem salário indicado"
+   ],
+   "location": "Portugal",
+   "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQHdx4NngvFyPA/company-logo_100_100/B4EZ5GHh6CHEAU-/0/1779292839822/jobgether_logo?e=2147483647&v=beta&t=86Xk6jTn5SYx8OIuRc_gwpv1rBQZ8l6-zCWNpsa3Iy0",
+   "partial": false,
+   "posted": "2026-12-17",
+   "profiles": {
+    "pedro": {
+     "flags": [
+      "1 sinal(is) negativo(s) (vendas/comissões/etc.)",
+      "sem salário indicado"
+     ],
+     "score": 7,
+     "themes": [
+      "Processos e melhoria contínua",
+      "Modelo operativo e organização",
+      "Gestão de operações"
+     ]
+    }
+   },
+   "remote": null,
+   "salary_max": null,
+   "salary_min": null,
+   "score": 7,
+   "source": "linkedin",
+   "title": "Responsable d'analyse commerciale",
+   "unverified": false,
+   "url": "https://www.linkedin.com/jobs/view/4502423751"
+  },
+  {
    "company": "ARGO - People Strategy",
    "domain": "",
    "first_seen": "2026-12-18",
@@ -5809,76 +5878,6 @@
    "title": "Chefe de Sala",
    "unverified": false,
    "url": "https://pt.indeed.com/viewjob?jk=35964d18a196a5a2"
-  },
-  {
-   "company": "NTU International A/S",
-   "domain": "",
-   "first_seen": "2026-12-10",
-   "flags": [
-    "sem salário indicado",
-    "descrição parcial: anos/línguas por confirmar"
-   ],
-   "location": "Lisboa, Portugal",
-   "logo": "https://media.licdn.com/dms/image/v2/C4D0BAQFDRv4Mhi6ZMA/company-logo_100_100/company-logo_100_100/0/1631345844278?e=2147483647&v=beta&t=zdiTS9f7agA6zASPg_Y11NNVjTzMOi0e5twYLfpLpjs",
-   "partial": true,
-   "posted": "2026-12-09",
-   "profiles": {
-    "pedro": {
-     "flags": [
-      "sem salário indicado",
-      "descrição parcial: anos/línguas por confirmar"
-     ],
-     "score": 14,
-     "themes": [
-      "Sustentabilidade e ESG",
-      "Clima e ambiente"
-     ]
-    }
-   },
-   "remote": null,
-   "salary_max": null,
-   "salary_min": null,
-   "score": 14,
-   "source": "linkedin",
-   "title": "Environmental, Social and Governance (ESG) Expert (Cat. II)",
-   "unverified": false,
-   "url": "https://www.linkedin.com/jobs/view/4500446731"
-  },
-  {
-   "company": "Muehlhan Wind Service",
-   "domain": "",
-   "first_seen": "2026-12-10",
-   "flags": [
-    "menciona holandês/alemão/francês: confirmar se é obrigatório",
-    "não indica anos de experiência",
-    "sem salário indicado"
-   ],
-   "location": "Mortágua, Viseu, Portugal",
-   "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHnT6Vlht5blg/company-logo_100_100/B4DZ0A4PGRGsAU-/0/1773836235545/muehlhan_wind_logo?e=2147483647&v=beta&t=otqjGr_XJ1gnPJd4qVR6A7evTlD0M2wIt6TJP0lRcjY",
-   "partial": false,
-   "posted": "2026-12-09",
-   "profiles": {
-    "pedro": {
-     "flags": [
-      "menciona holandês/alemão/francês: confirmar se é obrigatório",
-      "não indica anos de experiência",
-      "sem salário indicado"
-     ],
-     "score": 9,
-     "themes": [
-      "Gestão de operações",
-      "Utilities: energia, água e resíduos"
-     ]
-    }
-   },
-   "remote": null,
-   "salary_max": null,
-   "salary_min": null,
-   "score": 9,
-   "source": "linkedin",
-   "title": "Project Manager - Service Onshore - EMEA",
-   "unverified": false,
-   "url": "https://www.linkedin.com/jobs/view/4499616392"
   }
  ],
  "rules_hash": "bdcba1604f31",
@@ -22713,8 +22712,8 @@
   },
   "https://pt.indeed.com/viewjob?jk=5d54b9d3fa8a4f1a": {
    "ev": [
-    "pedro",
-    "maria"
+    "maria",
+    "pedro"
    ],
    "first_seen": "2026-12-19",
    "k": "nau hotels resorts|governanta de andares",
@@ -39632,6 +39631,15 @@
    "k": "verve|senior machine learning engineer verve for advertisers",
    "why": "título excluído ((software|data|devops|cloud|machine learning|ml|ai|backend|back-end|frontend|front-end|full ?stack|qa|test|network|systems|platform|security|mobile|embedded|firmware|hardware|electronics|mechanical|process automation|plc|automation|reliability|production|manufacturing|quality) engineer|engenheir[oa]s? (de )?(software|inform[áa]tic|dados|redes|sistemas|mec[âa]nic|eletr[óo]nic|eletrot[ée]cnic|produ[çc][ãa]o|qualidade|automa[çc][ãa]o|civil|de obra|estruturas)|architect\\b|arquitet[oa]\\b|(?<!environmental )(?<!climate )scientist|full ?stack|back-?end|front-?end|\\bQA\\b|tester|tech lead|programador|site reliability|(\\bIT|\\bICT|cloud|network|tech|technology|digital|data|server) infrastructure|infrastructure (engineer|architect|administrator|operations|support)|infraestruturas? (tecnol|inform[áa]tic|de TI|cloud|de redes))"
   },
+  "https://pt.indeed.com/viewjob?jk=c4dfc35c8b11af29": {
+   "ev": [
+    "maria",
+    "pedro"
+   ],
+   "first_seen": "2026-12-19",
+   "k": "generix|kubernetes platform engineer",
+   "why": "título excluído ((software|data|devops|cloud|machine learning|ml|ai|backend|back-end|frontend|front-end|full ?stack|qa|test|network|systems|platform|security|mobile|embedded|firmware|hardware|electronics|mechanical|process automation|plc|automation|reliability|production|manufacturing|quality) engineer|engenheir[oa]s? (de )?(software|inform[áa]tic|dados|redes|sistemas|mec[âa]nic|eletr[óo]nic|eletrot[ée]cnic|produ[çc][ãa]o|qualidade|automa[çc][ãa]o|civil|de obra|estruturas)|architect\\b|arquitet[oa]\\b|(?<!environmental )(?<!climate )scientist|full ?stack|back-?end|front-?end|\\bQA\\b|tester|tech lead|programador|site reliability|(\\bIT|\\bICT|cloud|network|tech|technology|digital|data|server) infrastructure|infrastructure (engineer|architect|administrator|operations|support)|infraestruturas? (tecnol|inform[áa]tic|de TI|cloud|de redes))"
+  },
   "https://pt.indeed.com/viewjob?jk=c523fe4fcda066c3": {
    "ev": [
     "maria",
@@ -43092,6 +43100,15 @@
    "k": "mcoutinho|rececionista rent a car porto 441 2026",
    "why": "título excluído ((?<!moderniza[çc][ãa]o )(?<!simplifica[çc][ãa]o )(?<!reforma )administrativ|back[- ]?office|\\bKYC\\b|\\bAML\\b|rece[çc]ionist|receptionist|front ?office|secret[áa]ri[oa]\\b|auxiliar|ajudante|operacional de|assistente (de )?(loja|armaz|cozinha|limpeza|geral)|fiel de armaz|armaz[ée]m|log[íi]stic|warehouse|picking|gestor[a]? de frota|fleet|centro de sa[úu]de|unidade de (sa[úu]de|cuidados)|cl[íi]nic|hospital|farm[áa]cia|enfermag|enfermeir|m[ée]dic[oa]\\b|dentist|fisioterap|cuidador|lar de idosos|golfe|golf|hotel|restaura|cozinh|limpeza|seguran[çc]a privada|vigilante|call ?cent|contact ?cent|customer care|talent acquisition|recruit|recrutador|recrutamento|headhunt|facility manager|manager facility|facilities (manager|coordinator|technician)|telco|telecom|\\bS/?4\\b|\\bHANA\\b|cegid|\\bPHC\\b|primavera|consultor funcional|functional consultant|engineering manager|oper[áa]ri|servente|indiferenciad|cantoneir|eletricista|canalizador|serralheir|soldador|jardineir|condutor|pedreir|calceteir|carpinteir|\\bBig ?(4|Four)\\b)"
   },
+  "https://pt.indeed.com/viewjob?jk=dc087534eb6a124c": {
+   "ev": [
+    "maria",
+    "pedro"
+   ],
+   "first_seen": "2026-12-19",
+   "k": "bosch|microsoft dynamics 365 developer",
+   "why": "título excluído (software engineer|developer|devops|data engineer|ml engineer|engenheiro de software|sre\\b)"
+  },
   "https://pt.indeed.com/viewjob?jk=dc0c369d763f13df": {
    "ev": [
     "maria",
@@ -44183,6 +44200,20 @@
    "first_seen": "2026-11-16",
    "k": "aph|gestor comercial lares e ipss norte",
    "why": "título excluído (account manager|key account|\\bKAM\\b|business development|comercial|commercial (manager|director|lead|analyst|specialist|officer|executive|coordinator)|customer (service|support|success)|apoio ao cliente|speaker)"
+  },
+  "https://pt.indeed.com/viewjob?jk=e272f568d691ac7f": {
+   "ev": [
+    "maria",
+    "pedro"
+   ],
+   "first_seen": "2026-12-19",
+   "k": "stalman|responsavel de recursos humanos e administracao",
+   "per": {
+    "maria": "sem nenhum dos temas do perfil (pontuação 0)",
+    "pedro": "salário máximo 25200 abaixo de 30000"
+   },
+   "score": 0,
+   "why": "salário máximo 25200 abaixo de 30000"
   },
   "https://pt.indeed.com/viewjob?jk=e283eb3f02cb6cf9": {
    "ev": [
@@ -76840,8 +76871,8 @@
   },
   "https://www.linkedin.com/jobs/view/4485592341": {
    "ev": [
-    "pedro",
-    "maria"
+    "maria",
+    "pedro"
    ],
    "first_seen": "2026-12-19",
    "k": "thermo fisher scientific|fsp regulatory affairs manager regulatory intelligence mc",
@@ -81053,6 +81084,15 @@
    "first_seen": "2026-11-26",
    "k": "philip morris international|sr manager tech ai delivery",
    "why": "duplicada noutra fonte"
+  },
+  "https://www.linkedin.com/jobs/view/4487852427": {
+   "ev": [
+    "maria",
+    "pedro"
+   ],
+   "first_seen": "2026-12-19",
+   "k": "adidas|senior manager global procurement logistics",
+   "why": "título excluído (administrativ|rece[çc]ionist|receptionist|front ?office|secret[áa]ri[oa]\\b|auxiliar|ajudante|operacional de|assistente (de )?(loja|armaz|cozinha|limpeza|geral)|fiel de armaz|armaz[ée]m|log[íi]stic|warehouse|picking|gestor[a]? de frota|fleet|centro de sa[úu]de|cl[íi]nica|hospital|farm[áa]cia|enfermag|cuidador|lar de idosos|golfe|golf|hotel|restaura|cozinh|limpeza|seguran[çc]a privada|vigilante|call ?cent|contact ?cent|customer care|talent acquisition|recruit|recrutador|facility manager|manager facility|facilities (manager|coordinator|technician)|telco|telecom|\\bS/?4\\b|\\bHANA\\b|cegid|\\bPHC\\b|primavera|consultor funcional|functional consultant|engineering manager)"
   },
   "https://www.linkedin.com/jobs/view/4487856945": {
    "ev": [
@@ -160875,6 +160915,19 @@
    "score": 3,
    "why": "sem nenhum dos temas do perfil (pontuação 3)"
   },
+  "https://www.linkedin.com/jobs/view/4500410789": {
+   "ev": [
+    "maria",
+    "pedro"
+   ],
+   "first_seen": "2026-12-19",
+   "k": "younited|market development executive",
+   "per": {
+    "maria": "sem nenhum dos temas do perfil (pontuação 2)"
+   },
+   "score": 2,
+   "why": "sem nenhum dos temas do perfil (pontuação 2)"
+  },
   "https://www.linkedin.com/jobs/view/4500412168": {
    "ev": [
     "maria",
@@ -164662,8 +164715,8 @@
   },
   "https://www.linkedin.com/jobs/view/4501141761": {
    "ev": [
-    "pedro",
-    "maria"
+    "maria",
+    "pedro"
    ],
    "first_seen": "2026-12-19",
    "k": "michael page|electrical design engineer",
@@ -172174,6 +172227,15 @@
    "k": "nextlane|dms product manager",
    "why": "título excluído (product (manager|owner|ops|development)|product management)"
   },
+  "https://www.linkedin.com/jobs/view/4502207587": {
+   "ev": [
+    "pedro",
+    "maria"
+   ],
+   "first_seen": "2026-12-19",
+   "k": "addactis|senior pre sales international",
+   "why": "duplicada noutra fonte"
+  },
   "https://www.linkedin.com/jobs/view/4502208354": {
    "ev": [
     "maria",
@@ -173062,6 +173124,20 @@
    "first_seen": "2026-12-17",
    "k": "claranet|business developer manager",
    "why": "duplicada noutra fonte"
+  },
+  "https://www.linkedin.com/jobs/view/4502423751": {
+   "ev": [
+    "maria",
+    "pedro"
+   ],
+   "first_seen": "2026-12-19",
+   "k": "jobgether|responsable d analyse commerciale",
+   "per": {
+    "maria": "sem nenhum dos temas do perfil (pontuação -1)",
+    "pedro": 7
+   },
+   "score": 7,
+   "why": ""
   },
   "https://www.linkedin.com/jobs/view/4502427528": {
    "ev": [
@@ -174350,6 +174426,15 @@
    "k": "closer consulting|cyber security consultant",
    "why": "título excluído (\\bIT\\b|\\bAI\\b|artificial intelligence|intelig[êe]ncia artificial|machine learning|\\bML\\b|chat ?bots?|gen ?ai\\b|(?-i:\\bIA\\b)|(?-i:\\bTI\\b)|\\bTIC\\b|\\bICT\\b|\\bdata\\b|\\bdados\\b|analytics|\\bBI\\b|business intelligence|crypto|blockchain|cyber|ciberseguran|information security|observability|\\bD365\\b|\\bERP\\b|\\bCRM\\b|eQMS|digital product|tech & ai|\\btech\\b|workplace specialist|sistemas e tecnologias de informa|sistemas de informa[çc][ãa]o|information systems|tecnologias? de informa|information technology|\\bsoftware\\b|\\bcloud\\b|\\bRPA\\b|low[- ]?code|outsystems|\\boracle\\b|workday|\\bIoT\\b|digital (transformation|consultant|consulting|solutions|strategy|marketing)|transforma[çc][ãa]o digital|consultor[a]? digital)"
   },
+  "https://www.linkedin.com/jobs/view/4502556681": {
+   "ev": [
+    "maria",
+    "pedro"
+   ],
+   "first_seen": "2026-12-19",
+   "k": "azevedos|international business developer",
+   "why": "título excluído (software|developer|devops|\\bengineer\\b|engenheir[oa]s?\\b|architect\\b|programador|full ?stack|\\bQA\\b)"
+  },
   "https://www.linkedin.com/jobs/view/4502557254": {
    "ev": [
     "maria",
@@ -174402,8 +174487,8 @@
   },
   "https://www.linkedin.com/jobs/view/4502563667": {
    "ev": [
-    "pedro",
-    "maria"
+    "maria",
+    "pedro"
    ],
    "first_seen": "2026-12-19",
    "k": "capgemini engineering|windows systems administrator",
@@ -174445,10 +174530,19 @@
    "k": "itrtech|senior data ai governance specialist",
    "why": "título excluído (\\bIT\\b|\\bAI\\b|artificial intelligence|intelig[êe]ncia artificial|machine learning|\\bML\\b|chat ?bots?|gen ?ai\\b|(?-i:\\bIA\\b)|(?-i:\\bTI\\b)|\\bTIC\\b|\\bICT\\b|\\bdata\\b|\\bdados\\b|analytics|\\bBI\\b|business intelligence|crypto|blockchain|cyber|ciberseguran|information security|observability|\\bD365\\b|\\bERP\\b|\\bCRM\\b|eQMS|digital product|tech & ai|\\btech\\b|workplace specialist|sistemas e tecnologias de informa|sistemas de informa[çc][ãa]o|information systems|tecnologias? de informa|information technology|\\bsoftware\\b|\\bcloud\\b|\\bRPA\\b|low[- ]?code|outsystems|\\boracle\\b|workday|\\bIoT\\b|digital (transformation|consultant|consulting|solutions|strategy|marketing)|transforma[çc][ãa]o digital|consultor[a]? digital)"
   },
-  "https://www.linkedin.com/jobs/view/4502587680": {
+  "https://www.linkedin.com/jobs/view/4502585644": {
    "ev": [
     "pedro",
     "maria"
+   ],
+   "first_seen": "2026-12-19",
+   "k": "esteve|sales specialist porto",
+   "why": "duplicada noutra fonte"
+  },
+  "https://www.linkedin.com/jobs/view/4502587680": {
+   "ev": [
+    "maria",
+    "pedro"
    ],
    "first_seen": "2026-12-19",
    "k": "verisure|technical product regulatory affairs analyst",
@@ -174471,6 +174565,15 @@
    "first_seen": "2026-12-19",
    "k": "roskilde university|professor of comparative european sociology and criminology with a focus on insecurity value studies and survey methods",
    "why": "título excluído (motorista|driver|operador|operator|t[ée]c\\.|technician|manuten[çc][ãa]o|enfermeir|m[ée]dic[oa]\\b|professor|docente)"
+  },
+  "https://www.linkedin.com/jobs/view/4502593843": {
+   "ev": [
+    "maria",
+    "pedro"
+   ],
+   "first_seen": "2026-12-19",
+   "k": "icmpd turkiye temsilciligi|va26p210v01 project manager",
+   "why": "local fora do alvo (Viena, Viena, Áustria)"
   },
   "https://www.linkedin.com/jobs/view/4502596339": {
    "ev": [
@@ -175014,8 +175117,8 @@
   },
   "https://www.linkedin.com/jobs/view/4502653968": {
    "ev": [
-    "pedro",
-    "maria"
+    "maria",
+    "pedro"
    ],
    "first_seen": "2026-12-19",
    "k": "fyld|data engineer",
@@ -175293,6 +175396,19 @@
    "first_seen": "2026-12-15",
    "k": "ebankit|project manager",
    "why": "duplicada noutra fonte"
+  },
+  "https://www.linkedin.com/jobs/view/4502669908": {
+   "ev": [
+    "maria",
+    "pedro"
+   ],
+   "first_seen": "2026-12-19",
+   "k": "ipify|formalities officer paralegal",
+   "per": {
+    "maria": "Bruxelas, Região de Bruxelas, Bélgica: só entra se o anúncio disser que é 100% remota"
+   },
+   "score": 0,
+   "why": "Bruxelas, Região de Bruxelas, Bélgica: só entra se o anúncio disser que é 100% remota"
   },
   "https://www.linkedin.com/jobs/view/4502670615": {
    "ev": [
@@ -176214,6 +176330,15 @@
    "score": 2,
    "why": "sem nenhum dos temas do perfil (pontuação 2)"
   },
+  "https://www.linkedin.com/jobs/view/4502771534": {
+   "ev": [
+    "maria",
+    "pedro"
+   ],
+   "first_seen": "2026-12-19",
+   "k": "pwc|audit assistant associate october 2027",
+   "why": "empresa excluída deste perfil"
+  },
   "https://www.linkedin.com/jobs/view/4502772686": {
    "ev": [
     "maria",
@@ -176254,6 +176379,20 @@
    "first_seen": "2026-12-16",
    "k": "eubam libya|administrative agent contract agent fgii eeas headquaters pol africa 2 job no 530235",
    "why": "duplicada noutra fonte"
+  },
+  "https://www.linkedin.com/jobs/view/4502804306": {
+   "ev": [
+    "maria",
+    "pedro"
+   ],
+   "first_seen": "2026-12-19",
+   "k": "adecco permanent recruitment|area manager",
+   "per": {
+    "maria": "sem nenhum dos temas do perfil (pontuação 0)",
+    "pedro": 9
+   },
+   "score": 9,
+   "why": ""
   },
   "https://www.linkedin.com/jobs/view/4502905999": {
    "ev": [
@@ -176878,8 +177017,8 @@
   },
   "https://www.linkedin.com/jobs/view/4502962647": {
    "ev": [
-    "pedro",
-    "maria"
+    "maria",
+    "pedro"
    ],
    "first_seen": "2026-12-19",
    "k": "iterable|senior deal desk analyst",
@@ -177052,8 +177191,8 @@
   },
   "https://www.linkedin.com/jobs/view/4502991912": {
    "ev": [
-    "pedro",
-    "maria"
+    "maria",
+    "pedro"
    ],
    "first_seen": "2026-12-19",
    "k": "technoedif|supervisor de eletricidade e instrumentacao sines",
@@ -178571,8 +178710,8 @@
   },
   "https://www.linkedin.com/jobs/view/4503303391": {
    "ev": [
-    "pedro",
-    "maria"
+    "maria",
+    "pedro"
    ],
    "first_seen": "2026-12-19",
    "k": "technoedif|industrial safety engineers oeiras",
@@ -178603,8 +178742,8 @@
   },
   "https://www.linkedin.com/jobs/view/4503304340": {
    "ev": [
-    "pedro",
-    "maria"
+    "maria",
+    "pedro"
    ],
    "first_seen": "2026-12-19",
    "k": "technoedif|supervisor de pre comissionamento de instrumentacao sines",
@@ -178782,6 +178921,15 @@
    },
    "score": 9,
    "why": ""
+  },
+  "https://www.linkedin.com/jobs/view/4503377752": {
+   "ev": [
+    "pedro",
+    "maria"
+   ],
+   "first_seen": "2026-12-19",
+   "k": "brightpathcompany|content moderation spanish english lisbon",
+   "why": "duplicada noutra fonte"
   },
   "https://www.linkedin.com/jobs/view/4503403038": {
    "ev": [
@@ -179016,8 +179164,8 @@
   },
   "https://www.linkedin.com/jobs/view/4503456745": {
    "ev": [
-    "pedro",
-    "maria"
+    "maria",
+    "pedro"
    ],
    "first_seen": "2026-12-19",
    "k": "radius|sales advisor caldas da rainha",
@@ -179272,6 +179420,15 @@
    "score": 2,
    "why": "sem nenhum dos temas do perfil (pontuação 2)"
   },
+  "https://www.linkedin.com/jobs/view/4503474936": {
+   "ev": [
+    "maria",
+    "pedro"
+   ],
+   "first_seen": "2026-12-19",
+   "k": "regus|customer service manager",
+   "why": "título excluído (account manager|key account|\\bKAM\\b|business development|comercial|commercial (manager|director|lead|analyst|specialist|officer|executive|coordinator)|customer (service|support|success)|apoio ao cliente|speaker)"
+  },
   "https://www.linkedin.com/jobs/view/4503475717": {
    "ev": [
     "maria",
@@ -179280,6 +179437,19 @@
    "first_seen": "2026-12-18",
    "k": "eurofins|candidatura espontanea",
    "why": "título excluído (candidatura espont[âa]nea|spontaneous application)"
+  },
+  "https://www.linkedin.com/jobs/view/4503475910": {
+   "ev": [
+    "maria",
+    "pedro"
+   ],
+   "first_seen": "2026-12-19",
+   "k": "solarpower europe|communications advisor campaigns partnerships",
+   "per": {
+    "maria": "Bruxelas, Região de Bruxelas, Bélgica: só entra se o anúncio disser que é 100% remota"
+   },
+   "score": 0,
+   "why": "Bruxelas, Região de Bruxelas, Bélgica: só entra se o anúncio disser que é 100% remota"
   },
   "https://www.linkedin.com/jobs/view/4503476129": {
    "ev": [
@@ -180775,6 +180945,15 @@
    "k": "lcg|gestor de sistemas operacionais",
    "why": "duplicada noutra fonte"
   },
+  "https://www.linkedin.com/jobs/view/4503962260": {
+   "ev": [
+    "maria",
+    "pedro"
+   ],
+   "first_seen": "2026-12-19",
+   "k": "las art foundation|senior grants manager",
+   "why": "local fora do alvo (Berlim, Berlim, Alemanha)"
+  },
   "https://www.linkedin.com/jobs/view/4503962476": {
    "ev": [
     "maria",
@@ -181432,6 +181611,20 @@
    "k": "agris|tecnico de melhoria continua i d agris torres vedras",
    "why": "duplicada noutra fonte"
   },
+  "https://www.linkedin.com/jobs/view/4503994772": {
+   "ev": [
+    "maria",
+    "pedro"
+   ],
+   "first_seen": "2026-12-19",
+   "k": "gomore|market specialist",
+   "per": {
+    "maria": "sem nenhum dos temas do perfil (pontuação 1)",
+    "pedro": "sem nenhum dos temas do perfil (pontuação 0)"
+   },
+   "score": 0,
+   "why": "sem nenhum dos temas do perfil (pontuação 0)"
+  },
   "https://www.linkedin.com/jobs/view/4503995598": {
    "ev": [
     "maria",
@@ -181467,6 +181660,20 @@
    },
    "score": 0,
    "why": "Bruxelas, Região de Bruxelas, Bélgica: anúncio fala de híbrido ou escritório"
+  },
+  "https://www.linkedin.com/jobs/view/4503999052": {
+   "ev": [
+    "maria",
+    "pedro"
+   ],
+   "first_seen": "2026-12-19",
+   "k": "delox|r d and technical support specialist",
+   "per": {
+    "maria": "só um tema, e não no título: a vaga não é sobre isso",
+    "pedro": "sem nenhum dos temas do perfil (pontuação 0)"
+   },
+   "score": 0,
+   "why": "sem nenhum dos temas do perfil (pontuação 0)"
   },
   "https://www.linkedin.com/jobs/view/4503999164": {
    "ev": [
@@ -181673,6 +181880,20 @@
    "score": 0,
    "why": "título excluído (\\bIT\\b|\\bAI\\b|artificial intelligence|intelig[êe]ncia artificial|machine learning|\\bML\\b|chat ?bots?|gen ?ai\\b|(?-i:\\bIA\\b)|(?-i:\\bTI\\b)|\\bTIC\\b|\\bICT\\b|\\bdata\\b|\\bdados\\b|analytics|\\bBI\\b|business intelligence|crypto|blockchain|cyber|ciberseguran|information security|observability|\\bD365\\b|\\bERP\\b|\\bCRM\\b|eQMS|digital product|tech & ai|\\btech\\b|workplace specialist|sistemas e tecnologias de informa|sistemas de informa[çc][ãa]o|information systems|tecnologias? de informa|information technology|\\bsoftware\\b|\\bcloud\\b|\\bRPA\\b|low[- ]?code|outsystems|\\boracle\\b|workday|\\bIoT\\b|digital (transformation|consultant|consulting|solutions|strategy|marketing)|transforma[çc][ãa]o digital|consultor[a]? digital)"
   },
+  "https://www.linkedin.com/jobs/view/4504118078": {
+   "ev": [
+    "maria",
+    "pedro"
+   ],
+   "first_seen": "2026-12-19",
+   "k": "ntu international a s|access to finance experts senior and junior",
+   "per": {
+    "maria": "pede 12+ anos de experiência",
+    "pedro": "título excluído (intern\\b|internship|est[áa]gi|trainee|junior|júnior|graduate)"
+   },
+   "score": 0,
+   "why": "título excluído (intern\\b|internship|est[áa]gi|trainee|junior|júnior|graduate)"
+  },
   "https://www.linkedin.com/jobs/view/4504118122": {
    "ev": [
     "maria",
@@ -181818,8 +182039,8 @@
   },
   "https://www.linkedin.com/jobs/view/4504125854": {
    "ev": [
-    "pedro",
-    "maria"
+    "maria",
+    "pedro"
    ],
    "first_seen": "2026-12-19",
    "k": "affinity|data analyst",
@@ -181852,6 +182073,24 @@
    },
    "score": 2,
    "why": "sem nenhum dos temas do perfil (pontuação 2)"
+  },
+  "https://www.linkedin.com/jobs/view/4504128007": {
+   "ev": [
+    "maria",
+    "pedro"
+   ],
+   "first_seen": "2026-12-19",
+   "k": "pwc|junior internal communications social media specialist",
+   "why": "empresa excluída deste perfil"
+  },
+  "https://www.linkedin.com/jobs/view/4504128835": {
+   "ev": [
+    "pedro",
+    "maria"
+   ],
+   "first_seen": "2026-12-19",
+   "k": "critical software|railway senior engineer",
+   "why": "duplicada noutra fonte"
   },
   "https://www.linkedin.com/jobs/view/4504129921": {
    "ev": [
@@ -181983,8 +182222,8 @@
   },
   "https://www.linkedin.com/jobs/view/4504138584": {
    "ev": [
-    "pedro",
-    "maria"
+    "maria",
+    "pedro"
    ],
    "first_seen": "2026-12-19",
    "k": "deloitte|new graduates audit assurance it",
@@ -182317,6 +182556,15 @@
    "k": "capgemini engineering|linux system administrator",
    "why": "duplicada noutra fonte"
   },
+  "https://www.linkedin.com/jobs/view/4504193759": {
+   "ev": [
+    "pedro",
+    "maria"
+   ],
+   "first_seen": "2026-12-19",
+   "k": "volga partners|italian language labor payroll hr compliance specialist ai evaluator",
+   "why": "duplicada noutra fonte"
+  },
   "https://www.linkedin.com/jobs/view/4504195490": {
    "ev": [
     "maria",
@@ -182478,8 +182726,8 @@
   },
   "https://www.linkedin.com/jobs/view/4504358874": {
    "ev": [
-    "pedro",
-    "maria"
+    "maria",
+    "pedro"
    ],
    "first_seen": "2026-12-19",
    "k": "casais|blufab tecnico a comercial braga",
@@ -182530,6 +182778,24 @@
    },
    "score": -4,
    "why": "sem nenhum dos temas do perfil (pontuação -4)"
+  },
+  "https://www.linkedin.com/jobs/view/4504382446": {
+   "ev": [
+    "pedro",
+    "maria"
+   ],
+   "first_seen": "2026-12-19",
+   "k": "medizinischer dienst baden wurttemberg|referent fur politik stakeholdermanagement und koordination",
+   "why": "duplicada noutra fonte"
+  },
+  "https://www.linkedin.com/jobs/view/4504389053": {
+   "ev": [
+    "maria",
+    "pedro"
+   ],
+   "first_seen": "2026-12-19",
+   "k": "sapindex|ai governance specialist cumplimiento riesgo y gobierno de ia remoto latam y europa",
+   "why": "título excluído (\\bIT\\b|\\bAI\\b|artificial intelligence|intelig[êe]ncia artificial|machine learning|\\bML\\b|chat ?bots?|gen ?ai\\b|(?-i:\\bIA\\b)|(?-i:\\bTI\\b)|\\bTIC\\b|\\bICT\\b|\\bdata\\b|\\bdados\\b|analytics|\\bBI\\b|business intelligence|crypto|blockchain|cyber|ciberseguran|information security|observability|\\bD365\\b|\\bERP\\b|\\bCRM\\b|eQMS|digital product|tech & ai|\\btech\\b|workplace specialist|sistemas e tecnologias de informa|sistemas de informa[çc][ãa]o|information systems|tecnologias? de informa|information technology|\\bsoftware\\b|\\bcloud\\b|\\bRPA\\b|low[- ]?code|outsystems|\\boracle\\b|workday|\\bIoT\\b|digital (transformation|consultant|consulting|solutions|strategy|marketing)|transforma[çc][ãa]o digital|consultor[a]? digital)"
   },
   "https://www.peep.pt/jobs": {
    "ev": [
