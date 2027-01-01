@@ -67,7 +67,7 @@
    "last_ok": "2027-01-01"
   },
   "LinkedIn": {
-   "fail_streak": 1,
+   "fail_streak": 2,
    "last_ok": "2027-01-01"
   },
   "LinkedIn (Bruxelas, assuntos europeus)": {
@@ -75,23 +75,23 @@
    "last_ok": "2026-11-17"
   },
   "LinkedIn (Bruxelas, só remoto)": {
-   "fail_streak": 1,
+   "fail_streak": 2,
    "last_ok": "2027-01-01"
   },
   "LinkedIn (ambiente e sustentabilidade)": {
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_ok": "2027-01-01"
   },
   "LinkedIn (empresas-alvo)": {
-   "fail_streak": 1,
+   "fail_streak": 2,
    "last_ok": "2027-01-01"
   },
   "LinkedIn (política e assuntos europeus)": {
-   "fail_streak": 1,
+   "fail_streak": 0,
    "last_ok": "2027-01-01"
   },
   "LinkedIn (remoto UE)": {
-   "fail_streak": 1,
+   "fail_streak": 2,
    "last_ok": "2027-01-01"
   },
   "Plataforma ONGD": {
@@ -99,7 +99,7 @@
    "last_ok": "2027-01-01"
   },
   "Porto Ambiente": {
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_ok": "2027-01-01"
   },
   "ReliefWeb (remoto)": {
@@ -8103,8 +8103,8 @@
   },
   "https://pt.indeed.com/viewjob?jk=02bc4dca5d6fa557": {
    "ev": [
-    "pedro",
-    "maria"
+    "maria",
+    "pedro"
    ],
    "first_seen": "2027-01-01",
    "k": "tiffosi|sales assistant tiffosi beja",
@@ -15934,6 +15934,20 @@
    "first_seen": "2026-11-15",
    "k": "calvelex|programador full stack",
    "why": "título excluído ((software|data|devops|cloud|machine learning|ml|ai|backend|back-end|frontend|front-end|full ?stack|qa|test|network|systems|platform|security|mobile|embedded|firmware|hardware|electronics|mechanical|process automation|plc|automation|reliability|production|manufacturing|quality) engineer|engenheir[oa]s? (de )?(software|inform[áa]tic|dados|redes|sistemas|mec[âa]nic|eletr[óo]nic|eletrot[ée]cnic|produ[çc][ãa]o|qualidade|automa[çc][ãa]o|civil|de obra|estruturas)|architect\\b|arquitet[oa]\\b|(?<!environmental )(?<!climate )scientist|full ?stack|back-?end|front-?end|\\bQA\\b|tester|tech lead|programador|site reliability|(\\bIT|\\bICT|cloud|network|tech|technology|digital|data|server) infrastructure|infrastructure (engineer|architect|administrator|operations|support)|infraestruturas? (tecnol|inform[áa]tic|de TI|cloud|de redes))"
+  },
+  "https://pt.indeed.com/viewjob?jk=28f1b5c2561377db": {
+   "ev": [
+    "maria",
+    "pedro"
+   ],
+   "first_seen": "2027-01-01",
+   "k": "lume studio by carolina forte|vaga para manicure",
+   "per": {
+    "maria": "sem nenhum dos temas do perfil (pontuação 0)",
+    "pedro": "salário máximo 2800 abaixo de 30000"
+   },
+   "score": 0,
+   "why": "salário máximo 2800 abaixo de 30000"
   },
   "https://pt.indeed.com/viewjob?jk=28f6efaecfe93123": {
    "ev": [
@@ -45974,8 +45988,8 @@
   },
   "https://pt.indeed.com/viewjob?jk=bcdc27ffb6775181": {
    "ev": [
-    "pedro",
-    "maria"
+    "maria",
+    "pedro"
    ],
    "first_seen": "2027-01-01",
    "k": "edp|networks planning projects electrician",
@@ -49311,6 +49325,20 @@
    "k": "leroy merlin|operador a logistica part time",
    "why": "duplicada noutra fonte"
   },
+  "https://pt.indeed.com/viewjob?jk=cdb241b2c5d611c1": {
+   "ev": [
+    "maria",
+    "pedro"
+   ],
+   "first_seen": "2027-01-01",
+   "k": "mercadona|tecnico de instalacoes eletricas santarem",
+   "per": {
+    "maria": "sem nenhum dos temas do perfil (pontuação 0)",
+    "pedro": "título excluído (t[ée]c\\.|t[ée]cnic[oa]s? (de |superior de )?(manuten|instala|eletric|el[ée]tric|frio|avac|hvac|redes|inform[áa]tic|suporte|apoio|helpdesk|loja|vendas|comercial|obra civil|laborat)|(?<!environmental )(?<!sustainability )technician|manuten[çc][ãa]o|operador|operator)"
+   },
+   "score": 0,
+   "why": "título excluído (t[ée]c\\.|t[ée]cnic[oa]s? (de |superior de )?(manuten|instala|eletric|el[ée]tric|frio|avac|hvac|redes|inform[áa]tic|suporte|apoio|helpdesk|loja|vendas|comercial|obra civil|laborat)|(?<!environmental )(?<!sustainability )technician|manuten[çc][ãa]o|operador|operator)"
+  },
   "https://pt.indeed.com/viewjob?jk=cdb90bc6e2098338": {
    "ev": [
     "maria",
@@ -50749,6 +50777,20 @@
    "first_seen": "2026-12-11",
    "k": "jupus|revops",
    "why": "título excluído (\\bIT\\b|\\bAI\\b|artificial intelligence|intelig[êe]ncia artificial|machine learning|\\bML\\b|chat ?bots?|gen ?ai\\b|(?-i:\\bIA\\b)|(?-i:\\bTI\\b)|\\bTIC\\b|\\bICT\\b|\\bdata\\b|\\bdados\\b|analytics|\\bBI\\b|business intelligence|crypto|blockchain|cyber|ciberseguran|information security|observability|\\bD365\\b|\\bERP\\b|\\bCRM\\b|eQMS|digital product|tech & ai|\\btech\\b|workplace specialist|sistemas e tecnologias de informa|sistemas de informa[çc][ãa]o|information systems|tecnologias? de informa|information technology|\\bsoftware\\b|\\bcloud\\b|\\bRPA\\b|low[- ]?code|outsystems|\\boracle\\b|workday|\\bIoT\\b|digital (transformation|consultant|consulting|solutions|strategy|marketing)|transforma[çc][ãa]o digital|consultor[a]? digital)"
+  },
+  "https://pt.indeed.com/viewjob?jk=d53c93519b0f591e": {
+   "ev": [
+    "maria",
+    "pedro"
+   ],
+   "first_seen": "2027-01-01",
+   "k": "delta laser|tecnica de depilacao a laser",
+   "per": {
+    "maria": "sem nenhum dos temas do perfil (pontuação -3)",
+    "pedro": "sem nenhum dos temas do perfil (pontuação -3)"
+   },
+   "score": -3,
+   "why": "sem nenhum dos temas do perfil (pontuação -3)"
   },
   "https://pt.indeed.com/viewjob?jk=d53de158387b15ea": {
    "ev": [
@@ -53868,6 +53910,15 @@
    },
    "score": 0,
    "why": "título excluído (seguran[çc]a|safety|\\bQ?HS?SEQ?\\b|\\bQ?EHS\\b|(?-i:\\bSHEQ?\\b)|\\bQAS\\b|\\bQSA\\b|\\bSSA\\b|occupational health|sa[úu]de ocupacional|sa[úu]de no trabalho|\\bSST\\b|\\bSHST\\b|higiene e seguran|preven[çc][ãa]o de riscos|risk prevention)"
+  },
+  "https://pt.indeed.com/viewjob?jk=e4ea8e255780f104": {
+   "ev": [
+    "maria",
+    "pedro"
+   ],
+   "first_seen": "2027-01-01",
+   "k": "meganor comercio e manutencao auto|operador de armazem e logistica",
+   "why": "título excluído ((?<!moderniza[çc][ãa]o )(?<!simplifica[çc][ãa]o )(?<!reforma )administrativ|back[- ]?office|\\bKYC\\b|\\bAML\\b|rece[çc]ionist|receptionist|front ?office|secret[áa]ri[oa]\\b|auxiliar|ajudante|operacional de|assistente (de )?(loja|armaz|cozinha|limpeza|geral)|fiel de armaz|armaz[ée]m|log[íi]stic|warehouse|picking|gestor[a]? de frota|fleet|centro de sa[úu]de|unidade de (sa[úu]de|cuidados)|cl[íi]nic|hospital|farm[áa]cia|enfermag|enfermeir|m[ée]dic[oa]\\b|dentist|fisioterap|cuidador|lar de idosos|golfe|golf|hotel|restaura|cozinh|limpeza|seguran[çc]a privada|vigilante|call ?cent|contact ?cent|customer care|talent acquisition|recruit|recrutador|recrutamento|headhunt|facility manager|manager facility|facilities (manager|coordinator|technician)|telco|telecom|\\bS/?4\\b|\\bHANA\\b|cegid|\\bPHC\\b|primavera|consultor funcional|functional consultant|engineering manager|oper[áa]ri|servente|indiferenciad|cantoneir|eletricista|canalizador|serralheir|soldador|jardineir|condutor|pedreir|calceteir|carpinteir|\\bBig ?(4|Four)\\b)"
   },
   "https://pt.indeed.com/viewjob?jk=e4f1a5b14d68b708": {
    "ev": [
@@ -211559,6 +211610,15 @@
    "k": "kkrbb klinisch epidemiologisches krebsregister brandenburg berlin ggmbh|geschaftsfuhrer personal organisation und unternehmensentwicklung",
    "why": "duplicada noutra fonte"
   },
+  "https://www.linkedin.com/jobs/view/4505353016": {
+   "ev": [
+    "pedro",
+    "maria"
+   ],
+   "first_seen": "2027-01-01",
+   "k": "nokia|senior security compliance assessor",
+   "why": "duplicada noutra fonte"
+  },
   "https://www.linkedin.com/jobs/view/4505356735": {
    "ev": [
     "maria",
@@ -220797,6 +220857,15 @@
    },
    "score": 0,
    "why": "título excluído ((?<!carbon )(?<!ghg )(?<!emissions )accounting|contabil|risk analyst|marketing|atendedor|loja\\b|store\\b|chefe de turno|shift (lead|supervisor)|\\bturnos?\\b|\\bshifts?\\b|commercial excellence|content operations|hospitality|hotel)"
+  },
+  "https://www.linkedin.com/jobs/view/4507502158": {
+   "ev": [
+    "pedro",
+    "maria"
+   ],
+   "first_seen": "2027-01-01",
+   "k": "comparaja pt|assessor a de credito",
+   "why": "duplicada noutra fonte"
   },
   "https://www.linkedin.com/jobs/view/4507509163": {
    "ev": [
