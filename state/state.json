@@ -16,19 +16,19 @@
   },
   "BEP (emprego público)": {
    "fail_streak": 0,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "EDP (Lisboa)": {
    "fail_streak": 0,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "EDP (Porto)": {
    "fail_streak": 0,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "EMSA (agência europeia, Lisboa)": {
    "fail_streak": 0,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "EU Careers (agências, Lisboa)": {
    "fail_streak": 1,
@@ -40,7 +40,7 @@
   },
   "EuroBrussels (remoto)": {
    "fail_streak": 0,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Galp (Lisboa)": {
    "fail_streak": 1,
@@ -52,11 +52,11 @@
   },
   "Greenvolt": {
    "fail_streak": 0,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Indeed": {
    "fail_streak": 0,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "LIPOR": {
    "fail_streak": 1,
@@ -64,10 +64,10 @@
   },
   "Lightsource bp (Lisboa)": {
    "fail_streak": 0,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "LinkedIn": {
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_ok": "2027-01-01"
   },
   "LinkedIn (Bruxelas, assuntos europeus)": {
@@ -75,32 +75,32 @@
    "last_ok": "2026-11-17"
   },
   "LinkedIn (Bruxelas, só remoto)": {
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_ok": "2027-01-01"
   },
   "LinkedIn (ambiente e sustentabilidade)": {
-   "fail_streak": 0,
+   "fail_streak": 1,
    "last_ok": "2027-01-01"
   },
   "LinkedIn (empresas-alvo)": {
-   "fail_streak": 3,
+   "fail_streak": 4,
    "last_ok": "2027-01-01"
   },
   "LinkedIn (política e assuntos europeus)": {
    "fail_streak": 0,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "LinkedIn (remoto UE)": {
-   "fail_streak": 3,
-   "last_ok": "2027-01-01"
+   "fail_streak": 0,
+   "last_ok": "2027-01-02"
   },
   "Plataforma ONGD": {
    "fail_streak": 0,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Porto Ambiente": {
    "fail_streak": 0,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "ReliefWeb (remoto)": {
    "fail_streak": 1,
@@ -108,19 +108,19 @@
   },
   "Remotive": {
    "fail_streak": 0,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Systemiq": {
    "fail_streak": 0,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "UNU (Guimarães)": {
    "fail_streak": 0,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "UNjobs (Portugal)": {
    "fail_streak": 0,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   }
  },
  "logos": {
@@ -23668,6 +23668,15 @@
    "k": "the body shop|sales assistant loja strada outlet",
    "why": "título excluído ((?<!carbon )(?<!ghg )(?<!emissions )accounting|contabil|risk analyst|marketing|atendedor|loja\\b|store\\b|chefe de turno|shift (lead|supervisor)|\\bturnos?\\b|\\bshifts?\\b|commercial excellence|content operations|hospitality|hotel)"
   },
+  "https://pt.indeed.com/viewjob?jk=4c17703eecabd31d": {
+   "ev": [
+    "maria",
+    "pedro"
+   ],
+   "first_seen": "2027-01-02",
+   "k": "empire lisbon hotel|rececionista de hotel front office",
+   "why": "empresa excluída deste perfil"
+  },
   "https://pt.indeed.com/viewjob?jk=4c1e316fb0673890": {
    "ev": [
     "maria",
@@ -26104,8 +26113,8 @@
   },
   "https://pt.indeed.com/viewjob?jk=595f5cc2f476cf65": {
    "ev": [
-    "pedro",
-    "maria"
+    "maria",
+    "pedro"
    ],
    "first_seen": "2027-01-01",
    "k": "berrner|comercial berner lisboa cascais oeiras",
@@ -44120,8 +44129,8 @@
   },
   "https://pt.indeed.com/viewjob?jk=b37b212bdb76034b": {
    "ev": [
-    "pedro",
-    "maria"
+    "maria",
+    "pedro"
    ],
    "first_seen": "2027-01-01",
    "k": "berrner|comercial berner chaves",
@@ -213765,6 +213774,33 @@
    "score": 4,
    "why": "sem nenhum dos temas do perfil (pontuação 4)"
   },
+  "https://www.linkedin.com/jobs/view/4505775773": {
+   "ev": [
+    "pedro",
+    "maria"
+   ],
+   "first_seen": "2027-01-02",
+   "k": "dipartimento della funzione pubblica|azienda zero regione calabria selezione per 1 dirigente pta responsabile progettazione e gestione fondi europei e regionali sanitari presso lasp di crotone",
+   "why": "duplicada noutra fonte"
+  },
+  "https://www.linkedin.com/jobs/view/4505782423": {
+   "ev": [
+    "maria",
+    "pedro"
+   ],
+   "first_seen": "2027-01-02",
+   "k": "dipartimento della funzione pubblica|azienda zero regione calabria selezione per 1 dirigente pta responsabile progettazione e gestione fondi europei e regionali sanitari presso lasp di crotone",
+   "why": "local fora do alvo (Crotone, Calábria, Itália)"
+  },
+  "https://www.linkedin.com/jobs/view/4505782609": {
+   "ev": [
+    "pedro",
+    "maria"
+   ],
+   "first_seen": "2027-01-02",
+   "k": "icomat|project manager",
+   "why": "duplicada noutra fonte"
+  },
   "https://www.linkedin.com/jobs/view/4505802147": {
    "ev": [
     "maria",
@@ -218607,8 +218643,8 @@
   },
   "https://www.linkedin.com/jobs/view/4506748686": {
    "ev": [
-    "pedro",
-    "maria"
+    "maria",
+    "pedro"
    ],
    "first_seen": "2027-01-01",
    "k": "axians|business analyst",
@@ -218616,8 +218652,8 @@
   },
   "https://www.linkedin.com/jobs/view/4506784978": {
    "ev": [
-    "pedro",
-    "maria"
+    "maria",
+    "pedro"
    ],
    "first_seen": "2027-01-01",
    "k": "team lewis|account executive assessor de imprensa",
@@ -221268,8 +221304,8 @@
   },
   "https://www.linkedin.com/jobs/view/4507893260": {
    "ev": [
-    "pedro",
-    "maria"
+    "maria",
+    "pedro"
    ],
    "first_seen": "2027-01-01",
    "k": "agris|tecnico de melhoria continua i d agris torres vedras",
@@ -221277,8 +221313,8 @@
   },
   "https://www.linkedin.com/jobs/view/4507897818": {
    "ev": [
-    "pedro",
-    "maria"
+    "maria",
+    "pedro"
    ],
    "first_seen": "2027-01-01",
    "k": "greenvolt|operational asset data reporting analyst",
@@ -221286,8 +221322,8 @@
   },
   "https://www.linkedin.com/jobs/view/4507907064": {
    "ev": [
-    "pedro",
-    "maria"
+    "maria",
+    "pedro"
    ],
    "first_seen": "2027-01-01",
    "k": "irium|data engineer for a vehicle manufacturers company",
